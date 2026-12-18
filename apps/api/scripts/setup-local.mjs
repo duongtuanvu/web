@@ -67,9 +67,9 @@ try {
       ') ON CONFLICT(email) DO NOTHING;\n',
     { mode: 0o600 },
   );
-  run(['d1', 'migrations', 'apply', 'realty', '--local', ...persist]);
-  run(['d1', 'execute', 'realty', '--local', ...persist, '--file', 'seed.sql']);
-  run(['d1', 'execute', 'realty', '--local', ...persist, '--file', file]);
+  run(['d1', 'migrations', 'apply', 'DB', '--local', ...persist]);
+  run(['d1', 'execute', 'DB', '--local', ...persist, '--file', 'seed.sql']);
+  run(['d1', 'execute', 'DB', '--local', ...persist, '--file', file]);
   console.log(
     'Local demo ready. Login email:',
     creds.email,

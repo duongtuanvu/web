@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev --local --ip 127.0.0.1 --port 8787 --inspector-port 9244",
-    "db:migrate": "wrangler d1 migrations apply realty --local",
-    "db:seed": "wrangler d1 execute realty --local --file seed.sql",
+    "db:migrate": "wrangler d1 migrations apply DB --local",
+    "db:seed": "wrangler d1 execute DB --local --file seed.sql",
     "setup:local": "node scripts/setup-local.mjs",
     "test:api": "node --test tests/api.test.mjs",
     "test": "node --test tests/api.test.mjs",
