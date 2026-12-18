@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="rl-container rl-section" aria-live="polite" aria-busy="true"><p className="rl-kicker">Đang tải nội dung…</p><div className="rl-skel"/><div className="rl-grid three">{[1,2,3].map(i=><div key={i} className="rl-skel"/>)}</div></div>}

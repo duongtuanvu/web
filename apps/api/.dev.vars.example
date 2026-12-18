@@ -1,0 +1,4 @@
+# setup:local writes a unique JWT secret and a separate local admin password.
+# In a real deployment use Wrangler secret put JWT_SECRET, plus your exact HTTPS website origin.
+PUBLIC_ORIGIN=http://localhost:3000
+REALTY_DEMO=true

@@ -1,0 +1,1 @@
+import {CompanyPage} from "../../../components/public/CompanyPage";export const metadata={title:"Chính sách bảo mật",alternates:{canonical:"/chinh-sach-bao-mat"}};export default function Page(){return <CompanyPage slug="chinh-sach-bao-mat"/>}

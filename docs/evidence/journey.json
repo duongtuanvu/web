@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-18T07:52:35.791Z",
+  "tests": [
+    {
+      "name": "detail → favorites / compare / history persist after reload",
+      "ok": true
+    },
+    {
+      "name": "submit synthetic public consultation",
+      "ok": true
+    },
+    {
+      "name": "admin login JWT HttpOnly, reload authenticated",
+      "ok": true
+    },
+    {
+      "name": "consultation appears in CRM table and Kanban",
+      "ok": true
+    },
+    {
+      "name": "admin menu / functional lists, no horizontal overflow across five widths",
+      "ok": true
+    }
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,25 @@
+{
+  "tests": [
+    {
+      "name": "smart sentence → actual structured URL, chip edit/removal and clean mobile layout",
+      "ok": true
+    },
+    {
+      "name": "album opens, navigates with arrows and closes with Escape",
+      "ok": true
+    },
+    {
+      "name": "comparison hard limit 4, persists on reload, removes selected record",
+      "ok": true
+    },
+    {
+      "name": "viewing request → success and persisted appointment in local CRM",
+      "ok": true
+    },
+    {
+      "name": "personal theme switch from actual selector; all layouts readable on mobile + desktop",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

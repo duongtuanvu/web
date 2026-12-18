@@ -1,0 +1,12 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: true
+  unrs-resolver: true
+  '@parcel/watcher': true
+  protobufjs: false
+  core-js: false
+  msw: false

@@ -1,0 +1,7 @@
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.local-admin*
+.wrangler/
+dist/
+node_modules/

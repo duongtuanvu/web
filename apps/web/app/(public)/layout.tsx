@@ -1,0 +1,5 @@
+import type {ReactNode,CSSProperties} from "react";import {cookies} from "next/headers";import {getSettings} from "../../lib/public-data";import {Header,Footer} from "../../components/public/Shell";import "./realty.css";
+export async function generateMetadata(){const s=await getSettings();return {title:{default:s.seoTitle||s.brandName,template:"%s | "+s.brandName},description:s.seoDescription,icons:{icon:s.favicon||"/brand-mark.svg"}}}
+export const dynamic="force-dynamic";
+export default async function PublicLayout({children}:{children:ReactNode}){const s={...await getSettings()};const cookie=(await cookies()).get("realty-view")?.value;if(cookie==="luxury"||cookie==="marketplace"||cookie==="project")s.theme=cookie;
+return <div className={"rl-site rl-"+s.theme} style={{...(s.primaryColor&&/^#[\da-f]{6}$/i.test(s.primaryColor)?{"--brand-config":s.primaryColor}:{}),...(s.font&&/^[\w ,'\-]+$/.test(s.font)?{"--brand-font":s.font}:{})} as CSSProperties}><a className="rl-skip" href="#noi-dung">Đến nội dung</a><Header s={s}/><main id="noi-dung">{children}</main><Footer s={s}/></div>}

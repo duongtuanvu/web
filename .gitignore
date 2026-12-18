@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.open-next/
+.wrangler/
+*.tsbuildinfo
+.env*
+!.env.example
+!.env.local.example
+.dev.vars*
+!.dev.vars.example
+.build/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.sqlite*
+*.db
+.DS_Store
+
+# Local-only backups when restoring the fictional dataset.
+.demo-backups/

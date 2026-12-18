@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-18T07:50:24.610Z",
+  "tests": [
+    "Create agency profile",
+    "Create category and article using live category selector",
+    "Category rename propagated to article",
+    "Create static page",
+    "Project CRUD + batch R2 uploads, cover, ordering, real image served",
+    "Create role-scoped agent account",
+    "Agent navigation, direct route and server access denied for branding",
+    "CSV import and related listings link in project editor",
+    "Branding persists to public settings and demo SEO locked",
+    "Delete confirmation removes static page"
+  ],
+  "pageErrors": [],
+  "console": []
+}

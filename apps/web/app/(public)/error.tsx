@@ -1,0 +1,1 @@
+"use client";export default function ErrorPage({reset}:{error:Error;reset:()=>void}){return <div className="rl-container rl-section rl-empty"><h2>Chưa tải được nội dung</h2><p>Kiểm tra kết nối rồi thử lại. Thao tác này không thay đổi dữ liệu.</p><button className="rl-btn rl-primary" onClick={reset}>Thử lại</button></div>}

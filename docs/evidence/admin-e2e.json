@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-18T07:50:58.339Z",
+  "tests": [
+    "Authenticated dashboard via HttpOnly cookie; API stats rendered",
+    "Session persists after refresh",
+    "Create property from form and verify D1 data",
+    "Deep-link listing, edit price, verified after request",
+    "Assigned lead + local appointment correctly stored UTC",
+    "Add note, Kanban stage persists in D1",
+    "Search, clone, download real CSV",
+    "Real admin dashboard renders without page overflow across 375/390/768/1024/1440px",
+    "Real admin /properties renders without page overflow across 375/390/768/1024/1440px",
+    "Real admin /leads renders without page overflow across 375/390/768/1024/1440px",
+    "Real admin /settings renders without page overflow across 375/390/768/1024/1440px",
+    "Mobile navigation works at 375px",
+    "Note persists upon reopening"
+  ],
+  "pageErrors": [],
+  "console": []
+}

@@ -1,0 +1,1 @@
+import {CompanyPage} from "../../../components/public/CompanyPage";export const metadata={title:"Liên hệ",alternates:{canonical:"/lien-he"}};export default function Page(){return <CompanyPage slug="lien-he"/>}

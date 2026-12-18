@@ -1,0 +1,19 @@
+export type Property={id:string;slug:string;title:string;type:string;purpose:string;price:number;area:number;bedrooms:number;bathrooms:number;city:string;district:string;address:string;direction:string;furniture:string;amenities:string[];description:string;legal:string;images:string[];coverImage:string;videoUrl?:string;panoramaUrl?:string;floorPlan?:string;lat:number;lng:number;projectId?:string;agentId?:string;status:string;featured:boolean;seoTitle?:string;seoDescription?:string;createdAt:string;updatedAt:string};
+export type Project={id:string;slug:string;title:string;developer:string;description:string;city:string;district:string;address:string;lat:number;lng:number;amenities:string[];images:string[];coverImage:string;floorPlan?:string;progress:string;featured:boolean};
+export type Agent={id:string;slug:string;name:string;title:string;phone:string;email:string;zalo:string;avatar:string;bio:string};
+export type Article={id:string;slug:string;title:string;excerpt:string;body:string;category:string;coverImage:string;createdAt:string;updatedAt:string};
+export type Settings={brandName:string;logo:string;favicon:string;theme:"luxury"|"marketplace"|"project";primaryColor:string;font:string;banner:string;hotline:string;zalo:string;email:string;facebook:string;address:string;footer:string;about:string;seoTitle:string;seoDescription:string;indexEnabled:boolean;demoMode?:boolean;modules:Record<string,boolean>;menu:{label:string;href:string}[];partners:{name:string;url?:string}[];banners:{title:string;image:string;href?:string}[]};
+export const settingsDefault:Settings={brandName:"LinhSumi Realty",logo:"",favicon:"",theme:"luxury",primaryColor:"",font:"",banner:"/demo/hero.webp",hotline:"",zalo:"",email:"",facebook:"",address:"",footer:"",about:"",seoTitle:"LinhSumi Realty",seoDescription:"Tìm nhà theo cách của bạn.",indexEnabled:false,modules:{},menu:[],partners:[],banners:[]};
+export const typeNames:Record<string,string>={apartment:"Căn hộ",house:"Nhà riêng",villa:"Biệt thự",townhouse:"Nhà phố",shophouse:"Shophouse",land:"Đất nền",office:"Văn phòng",retail:"Mặt bằng"};
+export function money(n:number,full=false){if(!Number.isFinite(n))return "Liên hệ";const fmt=(v:number)=>v.toLocaleString("vi-VN",{maximumFractionDigits:2});return full?n.toLocaleString("vi-VN")+" ₫":n>=1e9?fmt(n/1e9)+" tỷ":n>=1e6?fmt(n/1e6)+" triệu":fmt(n)+" ₫"}
+export const priceLabel=(p:Pick<Property,"price"|"purpose">)=>money(p.price)+(p.purpose==="rent"?" / tháng":"");
+export const dateLabel=(s:string)=>s&&!Number.isNaN(Date.parse(s))?new Intl.DateTimeFormat("vi-VN",{dateStyle:"long",timeZone:"Asia/Ho_Chi_Minh"}).format(new Date(s)):"";
+export const safeAsset=(s:string|undefined,fb="/demo/hero.webp")=>s&&((s.startsWith("/")&&!s.startsWith("//"))||s.startsWith("https://"))?s:fb;
+export function safeHref(s:string|undefined){return s&&(/^\/(?!\/)/.test(s)||/^https?:\/\//.test(s))?s:undefined}
+export const tel=(s:string)=>"tel:"+s.replace(/[^+\d]/g,"");
+export function zalo(s:string){return /^https:\/\/zalo\.me\/[\w+-]+\/?$/.test(s)?s:/^\+?\d[\d\s.-]{7,}$/.test(s)?"https://zalo.me/"+s.replace(/\D/g,""):undefined}
+export const propLink=(p:Pick<Property,"slug">)=>"/bat-dong-san/"+encodeURIComponent(p.slug);
+export const navPublic=[{label:"Mua bán",href:"/bat-dong-san?purpose=sale"},{label:"Cho thuê",href:"/bat-dong-san?purpose=rent"},{label:"Dự án",href:"/du-an"},{label:"Góc nhìn",href:"/tin-tuc"}];
+
+
+export function activeHref(s:Settings,href:string){const p=href.split(/[?#]/)[0];for(const [path,key] of [["/bat-dong-san","properties"],["/yeu-thich","properties"],["/da-xem","properties"],["/so-sanh","comparison"],["/du-an","projects"],["/tin-tuc","articles"],["/moi-gioi","agents"],["/lien-he","contact"]])if((p===path||p.startsWith(path+"/"))&&s.modules?.[key]===false)return false;return true}

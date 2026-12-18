@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorView({reset}:{error:Error&{digest?:string},reset:()=>void}){return <main role="alert" style={{margin:"12vh auto",padding:24,maxWidth:620}}><h1 style={{fontSize:32,fontWeight:700}}>Chưa tải được nội dung</h1><p style={{margin:"12px 0 20px"}}>Dịch vụ tạm thời không phản hồi. Bạn có thể thử lại mà không cần nhập lại địa chỉ.</p><button onClick={reset} style={{borderRadius:10,padding:"12px 20px",background:"#173c40",color:"white"}}>Thử lại</button></main>;}

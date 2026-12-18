@@ -1,0 +1,1 @@
+import {CompanyPage} from "../../../components/public/CompanyPage";export const metadata={title:"Giới thiệu",alternates:{canonical:"/gioi-thieu"}};export default function Page(){return <CompanyPage slug="gioi-thieu"/>}

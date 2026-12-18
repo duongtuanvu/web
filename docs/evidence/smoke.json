@@ -1,0 +1,328 @@
+{
+  "at": "2026-12-18T07:52:22.961Z",
+  "origin": "http://localhost:3000",
+  "tests": [
+    {
+      "name": "public collections and request proxy",
+      "ok": true
+    },
+    {
+      "name": "demo has noindex + robots disallow",
+      "ok": true
+    },
+    {
+      "name": "375px /",
+      "ok": true
+    },
+    {
+      "name": "375px /bat-dong-san",
+      "ok": true
+    },
+    {
+      "name": "375px /du-an",
+      "ok": true
+    },
+    {
+      "name": "375px /tin-tuc",
+      "ok": true
+    },
+    {
+      "name": "375px /moi-gioi",
+      "ok": true
+    },
+    {
+      "name": "375px /gioi-thieu",
+      "ok": true
+    },
+    {
+      "name": "375px /lien-he",
+      "ok": true
+    },
+    {
+      "name": "375px /chinh-sach-bao-mat",
+      "ok": true
+    },
+    {
+      "name": "375px /yeu-thich",
+      "ok": true
+    },
+    {
+      "name": "375px /so-sanh",
+      "ok": true
+    },
+    {
+      "name": "375px /da-xem",
+      "ok": true
+    },
+    {
+      "name": "375px /admin",
+      "ok": true
+    },
+    {
+      "name": "375px /bat-dong-san/can-ho-logia-nang-som-cau-giay-1",
+      "ok": true
+    },
+    {
+      "name": "375px /du-an/moc-lan-courtyard",
+      "ok": true
+    },
+    {
+      "name": "375px /tin-tuc/mot-vong-xem-nha-bat-dau-tu-nguong-cua",
+      "ok": true
+    },
+    {
+      "name": "390px /",
+      "ok": true
+    },
+    {
+      "name": "390px /bat-dong-san",
+      "ok": true
+    },
+    {
+      "name": "390px /du-an",
+      "ok": true
+    },
+    {
+      "name": "390px /tin-tuc",
+      "ok": true
+    },
+    {
+      "name": "390px /moi-gioi",
+      "ok": true
+    },
+    {
+      "name": "390px /gioi-thieu",
+      "ok": true
+    },
+    {
+      "name": "390px /lien-he",
+      "ok": true
+    },
+    {
+      "name": "390px /chinh-sach-bao-mat",
+      "ok": true
+    },
+    {
+      "name": "390px /yeu-thich",
+      "ok": true
+    },
+    {
+      "name": "390px /so-sanh",
+      "ok": true
+    },
+    {
+      "name": "390px /da-xem",
+      "ok": true
+    },
+    {
+      "name": "390px /admin",
+      "ok": true
+    },
+    {
+      "name": "390px /bat-dong-san/can-ho-logia-nang-som-cau-giay-1",
+      "ok": true
+    },
+    {
+      "name": "390px /du-an/moc-lan-courtyard",
+      "ok": true
+    },
+    {
+      "name": "390px /tin-tuc/mot-vong-xem-nha-bat-dau-tu-nguong-cua",
+      "ok": true
+    },
+    {
+      "name": "768px /",
+      "ok": true
+    },
+    {
+      "name": "768px /bat-dong-san",
+      "ok": true
+    },
+    {
+      "name": "768px /du-an",
+      "ok": true
+    },
+    {
+      "name": "768px /tin-tuc",
+      "ok": true
+    },
+    {
+      "name": "768px /moi-gioi",
+      "ok": true
+    },
+    {
+      "name": "768px /gioi-thieu",
+      "ok": true
+    },
+    {
+      "name": "768px /lien-he",
+      "ok": true
+    },
+    {
+      "name": "768px /chinh-sach-bao-mat",
+      "ok": true
+    },
+    {
+      "name": "768px /yeu-thich",
+      "ok": true
+    },
+    {
+      "name": "768px /so-sanh",
+      "ok": true
+    },
+    {
+      "name": "768px /da-xem",
+      "ok": true
+    },
+    {
+      "name": "768px /admin",
+      "ok": true
+    },
+    {
+      "name": "768px /bat-dong-san/can-ho-logia-nang-som-cau-giay-1",
+      "ok": true
+    },
+    {
+      "name": "768px /du-an/moc-lan-courtyard",
+      "ok": true
+    },
+    {
+      "name": "768px /tin-tuc/mot-vong-xem-nha-bat-dau-tu-nguong-cua",
+      "ok": true
+    },
+    {
+      "name": "1024px /",
+      "ok": true
+    },
+    {
+      "name": "1024px /bat-dong-san",
+      "ok": true
+    },
+    {
+      "name": "1024px /du-an",
+      "ok": true
+    },
+    {
+      "name": "1024px /tin-tuc",
+      "ok": true
+    },
+    {
+      "name": "1024px /moi-gioi",
+      "ok": true
+    },
+    {
+      "name": "1024px /gioi-thieu",
+      "ok": true
+    },
+    {
+      "name": "1024px /lien-he",
+      "ok": true
+    },
+    {
+      "name": "1024px /chinh-sach-bao-mat",
+      "ok": true
+    },
+    {
+      "name": "1024px /yeu-thich",
+      "ok": true
+    },
+    {
+      "name": "1024px /so-sanh",
+      "ok": true
+    },
+    {
+      "name": "1024px /da-xem",
+      "ok": true
+    },
+    {
+      "name": "1024px /admin",
+      "ok": true
+    },
+    {
+      "name": "1024px /bat-dong-san/can-ho-logia-nang-som-cau-giay-1",
+      "ok": true
+    },
+    {
+      "name": "1024px /du-an/moc-lan-courtyard",
+      "ok": true
+    },
+    {
+      "name": "1024px /tin-tuc/mot-vong-xem-nha-bat-dau-tu-nguong-cua",
+      "ok": true
+    },
+    {
+      "name": "1440px /",
+      "ok": true
+    },
+    {
+      "name": "1440px /bat-dong-san",
+      "ok": true
+    },
+    {
+      "name": "1440px /du-an",
+      "ok": true
+    },
+    {
+      "name": "1440px /tin-tuc",
+      "ok": true
+    },
+    {
+      "name": "1440px /moi-gioi",
+      "ok": true
+    },
+    {
+      "name": "1440px /gioi-thieu",
+      "ok": true
+    },
+    {
+      "name": "1440px /lien-he",
+      "ok": true
+    },
+    {
+      "name": "1440px /chinh-sach-bao-mat",
+      "ok": true
+    },
+    {
+      "name": "1440px /yeu-thich",
+      "ok": true
+    },
+    {
+      "name": "1440px /so-sanh",
+      "ok": true
+    },
+    {
+      "name": "1440px /da-xem",
+      "ok": true
+    },
+    {
+      "name": "1440px /admin",
+      "ok": true
+    },
+    {
+      "name": "1440px /bat-dong-san/can-ho-logia-nang-som-cau-giay-1",
+      "ok": true
+    },
+    {
+      "name": "1440px /du-an/moc-lan-courtyard",
+      "ok": true
+    },
+    {
+      "name": "1440px /tin-tuc/mot-vong-xem-nha-bat-dau-tu-nguong-cua",
+      "ok": true
+    },
+    {
+      "name": "public find: range, purpose and count coherent",
+      "ok": true
+    },
+    {
+      "name": "three independent home theme previews",
+      "ok": true
+    },
+    {
+      "name": "admin private endpoint denied without login",
+      "ok": true
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": []
+}

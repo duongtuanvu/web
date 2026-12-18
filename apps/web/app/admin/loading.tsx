@@ -1,0 +1,1 @@
+export default function Loading(){return <main aria-busy="true" aria-label="Đang tải" style={{maxWidth:1100,margin:"70px auto",padding:"0 24px"}}><div style={{height:18,width:"28%",borderRadius:999,background:"#e1e9e5",marginBottom:20}}/><div style={{height:190,borderRadius:20,background:"linear-gradient(105deg,#eef2ef,#f6f4ed)"}}/></main>}

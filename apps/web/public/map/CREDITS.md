@@ -1,0 +1,7 @@
+# Nguồn bản đồ
+
+- Nền địa hình mặc định chạy cục bộ. Đất liền và sông được trích từ Natural Earth 1:50m, cắt trong khung 96°–117°Đ, 4°–27°B rồi đơn giản hóa để tải nhanh: https://www.naturalearthdata.com/about/terms-of-use/ (public domain; thương mại được phép). Nền là sơ đồ khái quát, không thể hiện đường phố hoặc ranh giới hành chính. Giá, tin và tọa độ tin là dữ liệu minh họa.
+- Dữ liệu gốc: https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_land.zip và https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip. Dùng GDAL ogr2ogr -clipsrc 96 4 117 27, -simplify 0.015 (đất) hoặc 0.009 (sông), GeoJSON tọa độ 3 số thập phân, bỏ thuộc tính không dùng.
+- Tùy chọn “Xem đường phố (trực tuyến)” chỉ tải ô đang hiển thị từ https://tile.openstreetmap.org sau thao tác của người dùng. Không cache ngoại tuyến, tải hàng loạt hoặc làm mới ô bản đồ cưỡng bức. Ghi công ngay dưới bản đồ: © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), dùng dịch vụ theo https://operations.osmfoundation.org/policies/tiles/. Dịch vụ không cam kết dung lượng/tính sẵn sàng; chọn nhà cung cấp phù hợp trước khi đưa vào sử dụng ở quy mô lớn. Mặc định không kết nối dịch vụ ngoài, không cần API key.
+
+Kiểm thử tương tác ở môi trường local đã seed: `node apps/web/tests/map.mjs`. Script chạy với Playwright Chromium, kiểm tra cụm, ghim giá, đường dẫn chi tiết, phạm vi lọc theo thành phố, hiển thị trên mobile và danh sách thay thế khi WebGL không khả dụng. Có thể truyền đường dẫn Chromium qua `CHROMIUM_PATH`.
