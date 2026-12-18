@@ -7,5 +7,6 @@
  "assets":{"directory":".open-next/assets","binding":"ASSETS"},
  "services":[{"binding":"REALTY_API","service":"linhsumi-realty-api"}],
  "workers_dev":false,
- "vars":{"INDEX_PUBLIC":"false","SITE_ORIGIN":"http://localhost:3000"}
+ "keep_vars":true,
+ "vars":{"INDEX_PUBLIC":"false"}
 }
